@@ -252,3 +252,16 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 0 
 .toast { position: fixed; left: 50%; bottom: 1.25rem; transform: translateX(-50%); z-index: 20; background: var(--pine, #1b4332); color: #fff; padding: .7rem 1.2rem; border-radius: 999px; font-weight: 700; box-shadow: 0 4px 14px rgba(0,0,0,.25); animation: toast-in .2s ease-out; }
 @keyframes toast-in { from { opacity: 0; transform: translate(-50%, .5rem); } to { opacity: 1; transform: translate(-50%, 0); } }
 @media (prefers-reduced-motion: reduce) { .toast { animation: none; } }
+
+/* ---- Cancelled: a hanging holiday sign in the header ---- */
+.cancel-sign {
+  position: relative; width: min(100%, 22rem); margin: 3rem auto 1.5rem; padding: 1.5rem .75rem 1.1rem;
+  background: var(--berry); border: 3px solid var(--gold); border-radius: var(--radius);
+  outline: 2px dashed rgba(255,255,255,.55); outline-offset: -10px;
+  box-shadow: 0 10px 24px rgba(0,0,0,.35); transform: rotate(-2deg);
+}
+.holly { position: absolute; left: 50%; top: -24px; width: 92px; height: 46px; transform: translateX(-50%); }
+.cancel-word { margin: 0; font-family: "Fraunces", Georgia, serif; font-weight: 800; font-size: clamp(2rem, 11vw, 3.2rem); line-height: 1.1; text-transform: uppercase; letter-spacing: .04em; }
+.cancel-when { margin: .25rem 0 0; font-weight: 700; color: #f3e3b8; }
+.lede strong { display: block; margin-top: .35rem; color: #fff; }
+.signoff { margin: 1rem 0 0; font-family: "Fraunces", Georgia, serif; font-size: 1.15rem; color: #f3e3b8; }
